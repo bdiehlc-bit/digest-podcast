@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "arquivo": "podcast/audio/2026-11-30.mp3",
+ "duracao": "4:50",
+ "segundos": 290,
+ "bytes": 1743069,
+ "blocos": 2,
+ "reaproveitados": 0,
+ "chamadas": 2,
+ "erros": [],
+ "modelos": [
+  "gemini-3.8-flash-tts"
+ ]
+}
