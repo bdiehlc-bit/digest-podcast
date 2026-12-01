@@ -1,5 +1,32 @@
 [
   {
+    "data": "2026-12-01",
+    "titulo": "Vooruit recusa nova reunião e crise do governo federal segue sem saída",
+    "duracao": "5:44",
+    "arquivo": "audio/2026-12-01.mp3",
+    "capitulos": [
+      "Vooruit recusa nova reunião de De Wever",
+      "Grupo dos Dez sem acordo salarial",
+      "O que muda em 1º de dezembro",
+      "Gás e luz: trocar de contrato?",
+      "Recorde de novas nacionalidades belgas",
+      "Dolimont defende orçamento valão",
+      "Lula oficializa Alckmin na Segurança",
+      "PF indicia Vorcaro e mais 13",
+      "Dívida bruta chega a 83,7% do PIB",
+      "STF mantém restrições a Flávio Bolsonaro",
+      "Anthropic adia próximo modelo",
+      "OpenAI pede limites à superinteligência",
+      "Google separa buscas do treino de IA",
+      "Amazon lança editores com agentes de IA",
+      "Europa tem 12 a 18 meses na IA",
+      "Canadá relata ataque com ajuda de IA",
+      "Sánchez deixa liderança do PSOE",
+      "Estônia fecha fronteira com a Rússia",
+      "UE contesta lei americana sobre chips"
+    ]
+  },
+  {
     "data": "2026-11-30",
     "titulo": "Vooruit deve faltar à reunião de De Wever e cobra indexação e taxa dos milionários",
     "duracao": "4:50",
@@ -340,33 +367,6 @@
       "Empréstimo de 45 bilhões à Ucrânia",
       "UE adia decisão sobre frango brasileiro",
       "EUA atacam base iraniana em Qeshm"
-    ]
-  },
-  {
-    "data": "2026-11-17",
-    "titulo": "Rei dá mais uma semana a De Wever para fechar o orçamento",
-    "duracao": "4:51",
-    "arquivo": "audio/2026-11-17.mp3",
-    "capitulos": [
-      "Rei prorroga missão de De Wever",
-      "Justiça investiga ministra Verlinden",
-      "Greve nacional em 23 de novembro",
-      "Vale-serviço mais caro na Valônia",
-      "Ottignies–Bruxelas ganha quatro vias",
-      "Orange demite 216 em Liège",
-      "Turmas de 24 alunos em 2028",
-      "Senado conclui ajuste fiscal",
-      "PL das big techs na Câmara",
-      "Moraes nega visitas a Bolsonaro",
-      "TRE-CE mantém condenação de Ciro",
-      "EUA apertam exportação de chips",
-      "Califórnia processa a OpenAI",
-      "Nvidia descarta volta de Huang",
-      "UE aprova compra do Commerzbank",
-      "BCE alerta para bolha de IA",
-      "Revolut Itália sob administração judicial",
-      "Trump encontra Xi e Putin",
-      "Cinco países fecham acordo com Ruanda"
     ]
   }
 ]
