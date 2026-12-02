@@ -1,5 +1,33 @@
 [
   {
+    "data": "2026-12-02",
+    "titulo": "Reforma da indexação dos salários trava no governo e entre patrões e sindicatos",
+    "duracao": "5:33",
+    "arquivo": "audio/2026-12-02.mp3",
+    "capitulos": [
+      "Reforma da indexação trava",
+      "Duodécimos provisórios aprovados em comissão",
+      "Ressalvas à compra de 11 F-35",
+      "Imposto sobre ganhos de capital supera meta",
+      "Fraude bancária sobe 35%",
+      "Flandres volta ao voto em papel",
+      "Morre Philippe Monfils",
+      "Boulos deixa o PSOL rumo ao PT",
+      "Lula negocia ministérios com o Centrão",
+      "PEC da Segurança promulgada na quinta",
+      "TSE e fraude na cota de gênero",
+      "PL das big techs na Câmara",
+      "Huang sabatinado no Congresso americano",
+      "UE proíbe apps de nudificação",
+      "Amazon lança modelo aberto Ergo",
+      "Character.AI quer vender dados",
+      "Morre Warren Buffett",
+      "Inflação da zona do euro cai",
+      "Elétricos superam gasolina na UE",
+      "Plano europeu de materiais avançados"
+    ]
+  },
+  {
     "data": "2026-12-01",
     "titulo": "Vooruit recusa nova reunião e crise do governo federal segue sem saída",
     "duracao": "5:44",
@@ -341,32 +369,6 @@
       "Irã ataca base no Kuwait",
       "BCE compara IA à bolha pontocom",
       "Inflação britânica sobe a 3,6%"
-    ]
-  },
-  {
-    "data": "2026-11-18",
-    "titulo": "Orçamento federal: ministro do Orçamento acusa Vandenbroucke de espalhar informação falsa sobre a indexação",
-    "duracao": "5:04",
-    "arquivo": "audio/2026-11-18.mp3",
-    "capitulos": [
-      "Orçamento: briga sobre indexação",
-      "Rota Crucke prorrogada até 2028",
-      "Valônia: reforma APE no Parlamento",
-      "SHAPE: conta sobe a 196,5 milhões",
-      "Windows 10: 780 mil PCs sem upgrade",
-      "Senado adia destaques do ajuste",
-      "Decreto do fim da escala 6x1",
-      "Aneel: maioria contra a Enel",
-      "PF entrega relatório a Fachin",
-      "Custo Brasil em R$ 3,5 trilhões",
-      "Nvidia supera previsões sem Huang",
-      "Amazon e Google: 30% da Anthropic",
-      "Gemini guarda chats por dois meses",
-      "UE aponta falhas da Temu",
-      "Previsão de outono da Comissão",
-      "Empréstimo de 45 bilhões à Ucrânia",
-      "UE adia decisão sobre frango brasileiro",
-      "EUA atacam base iraniana em Qeshm"
     ]
   }
 ]

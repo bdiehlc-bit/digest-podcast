@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Reforma da indexação dos salários trava no governo e entre patrões e sindicatos</title>
+      <description>Neste episódio: Reforma da indexação trava, Duodécimos provisórios aprovados em comissão, Ressalvas à compra de 11 F-35, Imposto sobre ganhos de capital supera meta, Fraude bancária sobe 35%, Flandres volta ao voto em papel, Morre Philippe Monfils, Boulos deixa o PSOL rumo ao PT, Lula negocia ministérios com o Centrão, PEC da Segurança promulgada na quinta, TSE e fraude na cota de gênero, PL das big techs na Câmara, Huang sabatinado no Congresso americano, UE proíbe apps de nudificação, Amazon lança modelo aberto Ergo, Character.AI quer vender dados, Morre Warren Buffett, Inflação da zona do euro cai, Elétricos superam gasolina na UE, Plano europeu de materiais avançados.</description>
+      <link>https://bdiehlc-bit.github.io/digest-podcast/?ep=2026-12-02</link>
+      <guid isPermaLink="false">2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+      <enclosure url="https://bdiehlc-bit.github.io/digest-podcast/audio/2026-12-02.mp3" length="2002845" type="audio/mpeg"/>
+      <itunes:duration>5:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Vooruit recusa nova reunião e crise do governo federal segue sem saída</title>
       <description>Neste episódio: Vooruit recusa nova reunião de De Wever, Grupo dos Dez sem acordo salarial, O que muda em 1º de dezembro, Gás e luz: trocar de contrato?, Recorde de novas nacionalidades belgas, Dolimont defende orçamento valão, Lula oficializa Alckmin na Segurança, PF indicia Vorcaro e mais 13, Dívida bruta chega a 83,7% do PIB, STF mantém restrições a Flávio Bolsonaro, Anthropic adia próximo modelo, OpenAI pede limites à superinteligência, Google separa buscas do treino de IA, Amazon lança editores com agentes de IA, Europa tem 12 a 18 meses na IA, Canadá relata ataque com ajuda de IA, Sánchez deixa liderança do PSOE, Estônia fecha fronteira com a Rússia, UE contesta lei americana sobre chips.</description>
       <link>https://bdiehlc-bit.github.io/digest-podcast/?ep=2026-12-01</link>
@@ -139,16 +149,6 @@
       <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
       <enclosure url="https://bdiehlc-bit.github.io/digest-podcast/audio/2026-11-19.mp3" length="1831485" type="audio/mpeg"/>
       <itunes:duration>5:05</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Orçamento federal: ministro do Orçamento acusa Vandenbroucke de espalhar informação falsa sobre a indexação</title>
-      <description>Neste episódio: Orçamento: briga sobre indexação, Rota Crucke prorrogada até 2028, Valônia: reforma APE no Parlamento, SHAPE: conta sobe a 196,5 milhões, Windows 10: 780 mil PCs sem upgrade, Senado adia destaques do ajuste, Decreto do fim da escala 6x1, Aneel: maioria contra a Enel, PF entrega relatório a Fachin, Custo Brasil em R$ 3,5 trilhões, Nvidia supera previsões sem Huang, Amazon e Google: 30% da Anthropic, Gemini guarda chats por dois meses, UE aponta falhas da Temu, Previsão de outono da Comissão, Empréstimo de 45 bilhões à Ucrânia, UE adia decisão sobre frango brasileiro, EUA atacam base iraniana em Qeshm.</description>
-      <link>https://bdiehlc-bit.github.io/digest-podcast/?ep=2026-11-18</link>
-      <guid isPermaLink="false">2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-      <enclosure url="https://bdiehlc-bit.github.io/digest-podcast/audio/2026-11-18.mp3" length="1824573" type="audio/mpeg"/>
-      <itunes:duration>5:04</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
