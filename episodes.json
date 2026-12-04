@@ -1,5 +1,33 @@
 [
   {
+    "data": "2026-12-04",
+    "titulo": "De Wever anuncia conclave do orçamento: sem acordo até 1º de janeiro, governo cai",
+    "duracao": "6:01",
+    "arquivo": "audio/2026-12-04.mp3",
+    "capitulos": [
+      "De Wever anuncia conclave do orçamento",
+      "Eletricidade bate recorde no atacado",
+      "Belfius muda padrão das transferências",
+      "Um em seis trabalhadores é estrangeiro",
+      "Polícia terá câmeras em tempo real",
+      "Famílias flamengas sem reserva financeira",
+      "Rei Philippe visita o Líbano",
+      "STF julga Lei da Dosimetria",
+      "Câmara aprova PL das big techs",
+      "PEC da Segurança e ministério de Alckmin",
+      "Segunda etapa do ajuste fiscal",
+      "Socorro de R$ 3 bilhões às aéreas",
+      "Huang sob pressão no Senado americano",
+      "Alerta sobre criptografia e queda do bitcoin",
+      "UE obriga Meta a facilitar denúncias",
+      "Belga Aikido passa a valer US$ 4 bilhões",
+      "Cerco à frota fantasma russa",
+      "Energia cara corta consumo dos europeus",
+      "Seguro-desemprego no menor nível desde 1969",
+      "Ataques a Kiev e tensão com Paris e Londres"
+    ]
+  },
+  {
     "data": "2026-12-03",
     "titulo": "De Wever convoca reunião decisiva sobre o orçamento nesta quinta às 11h",
     "duracao": "5:41",
@@ -343,34 +371,6 @@
       "Acordo UE–Reino Unido reverte parte do Brexit",
       "Ataques russos matam sete em Kiev",
       "Dinamarca expulsa adido russo"
-    ]
-  },
-  {
-    "data": "2026-11-20",
-    "titulo": "Greve e manifestação nacional na segunda, 23/11: o que esperar de trens, ônibus e metrô",
-    "duracao": "6:27",
-    "arquivo": "audio/2026-11-20.mp3",
-    "capitulos": [
-      "Greve nacional na segunda-feira, 23/11",
-      "Orçamento: N-VA e Vooruit voltam a conversar",
-      "Engagés sugerem indexação uma vez por ano",
-      "Câmara aprova regras para doentes de longa duração",
-      "Acordo sobre a fit note",
-      "Alerta laranja de chuva na Valônia",
-      "Fraude social rende mais de 300 milhões",
-      "Fachin envia quatro relatórios à PGR",
-      "Lula assina decreto da jornada 5x2",
-      "Pacote fiscal será votado na Câmara",
-      "Dosimetria será julgada em 4 de dezembro",
-      "PSD insiste em segundo turno no Rio",
-      "Anthropic dispara na estreia na Nasdaq",
-      "Comissão Europeia sofre ataque hacker",
-      "Meta Muse pode expor dados privados",
-      "Trump rejeita regulação global da IA",
-      "Trump, Putin e Xi assinam declaração",
-      "Rússia aceita negociar com os europeus",
-      "Bolsas e ouro caem após estreia",
-      "Data centers podem dobrar consumo de energia"
     ]
   }
 ]
