@@ -1,5 +1,31 @@
 [
   {
+    "data": "2026-12-05",
+    "titulo": "Escândalo na Justiça: chefe de gabinete adjunta de Verlinden é presa e oposição pede demissão da ministra",
+    "duracao": "5:16",
+    "arquivo": "audio/2026-12-05.mp3",
+    "capitulos": [
+      "Escândalo atinge ministra Verlinden",
+      "Seguro-desemprego: limitados caem à metade",
+      "Tribunal de Contas reprova contas federais",
+      "Flandres liga 38 radares de trecho",
+      "Retorno real das compras militares",
+      "STF forma maioria pela Dosimetria",
+      "Lula ameaça rever regras do Mercosul",
+      "PGR denuncia ex-presidente do INSS",
+      "Regras de transição do fim da 6x1",
+      "Pobreza no menor nível da série",
+      "Nvidia admite falhas em controles",
+      "TSMC investe mais US$ 100 bilhões",
+      "Apollo acusa OpenAI de limitar testes",
+      "Europa depende da SpaceX para lançar",
+      "EUA perdem 6 mil empregos",
+      "OCDE eleva previsão global",
+      "Lagarde vai comandar o Fórum Econômico",
+      "Alemanha estuda taxar carros elétricos"
+    ]
+  },
+  {
     "data": "2026-12-04",
     "titulo": "De Wever anuncia conclave do orçamento: sem acordo até 1º de janeiro, governo cai",
     "duracao": "6:01",
@@ -343,34 +369,6 @@
       "Ataque russo a Kryvyi Rih",
       "Irã ataca o Bahrein",
       "Eisenkot convida o Likud"
-    ]
-  },
-  {
-    "data": "2026-11-21",
-    "titulo": "Sem acordo no orçamento, governo federal aprova os primeiros duodécimos provisórios",
-    "duracao": "6:59",
-    "arquivo": "audio/2026-11-21.mp3",
-    "capitulos": [
-      "Governo aprova duodécimos provisórios",
-      "Municípios preparam eleição com voto em papel",
-      "Fitch mantém nota A+ da Bélgica",
-      "Química belga perdeu 11 mil empregos",
-      "Abono de férias dos operários garantido",
-      "Novas regras para a renda de integração",
-      "680 novas vagas em creches na Valônia",
-      "Jambon quer apertar sociedades de gestão",
-      "Bolsonaro é internado em Brasília",
-      "Caso Master: sigilo de relatório derrubado",
-      "Van Hattem mais perto de virar réu",
-      "Moraes mantém Flávio sem passaportes",
-      "Temporal devasta Tupanciretã no RS",
-      "Hipótese de Riemann resolvida com IA?",
-      "Ação da Anthropic cai 8,5%",
-      "Bending Spoons compra o Mailchimp",
-      "Rússia trava regras para robôs assassinos",
-      "Acordo UE–Reino Unido reverte parte do Brexit",
-      "Ataques russos matam sete em Kiev",
-      "Dinamarca expulsa adido russo"
     ]
   }
 ]
