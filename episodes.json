@@ -1,5 +1,29 @@
 [
   {
+    "data": "2026-12-06",
+    "titulo": "Conclave do orçamento federal começa nesta segunda às 14h em Bruxelas",
+    "duracao": "5:32",
+    "arquivo": "audio/2026-12-06.mp3",
+    "capitulos": [
+      "Conclave do orçamento começa segunda",
+      "Doel 4 e Tihange 3 rendem ao Estado",
+      "PS barra reforma das províncias valãs",
+      "Antuérpia deixa associação de municípios",
+      "Prévot: cessar-fogo no Líbano é teórico",
+      "Bolsonaro recebe alta e volta para casa",
+      "Lula faz dois procedimentos em São Paulo",
+      "Camilo relata nova PEC fiscal",
+      "Gilmar propõe tirar Master da Turma",
+      "Falhas de criptografia não são ameaça imediata",
+      "YouTube corta músicas feitas só por IA",
+      "Chefe do MI6 alerta para era de não-paz",
+      "Huang disse não me lembro 138 vezes",
+      "Crise de Ormuz custa bilhões ao Catar",
+      "Israel diz ter matado chefe do Hamas",
+      "Novembro passa de dois graus"
+    ]
+  },
+  {
     "data": "2026-12-05",
     "titulo": "Escândalo na Justiça: chefe de gabinete adjunta de Verlinden é presa e oposição pede demissão da ministra",
     "duracao": "5:16",
@@ -344,31 +368,6 @@
       "Choose France: 15 bilhões",
       "COP31 termina sem acordo",
       "Corveta russa afunda na Líbia"
-    ]
-  },
-  {
-    "data": "2026-11-22",
-    "titulo": "Controladores de voo param e voos nos aeroportos belgas são cancelados na segunda, 23/11",
-    "duracao": "4:34",
-    "arquivo": "audio/2026-11-22.mp3",
-    "capitulos": [
-      "Voos cancelados na segunda, 23/11",
-      "Rousseau e De Wever: três horas sem acordo",
-      "Groen aceita o nuclear",
-      "Defesa amplia base de Heverlee",
-      "Recém-formados em TI sem emprego",
-      "Bolsonaro na UTI",
-      "Lula defende ajuste fiscal",
-      "Janja coordena a posse",
-      "Zanin suspende congresso do Cidadania",
-      "Haddad defende taxar bilionários",
-      "Signal limita capturas de tela",
-      "FBI investiga invasão de banco de dados",
-      "Um mês de ciberataques na Europa",
-      "COP31: rascunho sem combustíveis fósseis",
-      "Ataque russo a Kryvyi Rih",
-      "Irã ataca o Bahrein",
-      "Eisenkot convida o Likud"
     ]
   }
 ]
