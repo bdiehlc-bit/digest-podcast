@@ -1,5 +1,31 @@
 [
  {
+  "data": "2026-12-11",
+  "titulo": "Orçamento belga: negociação retoma hoje às 15h e Vooruit diz que proposta ainda é insuficiente",
+  "duracao": "5:40",
+  "arquivo": "audio/2026-12-11.mp3",
+  "capitulos": [
+   "Orçamento retoma hoje às 15h",
+   "Moção sobre Verlinden sem quórum",
+   "Valônia barra orçamentos de Liège e Charleroi",
+   "Cigarro volta aos supermercados",
+   "Cloudflare desliga 1.1.1.1 na Bélgica",
+   "Vazamento de dados na hey!",
+   "Câmara aprova texto-base da PEC",
+   "Taxa sobre big techs vai à sanção",
+   "Lula diplomado: não disputo mais",
+   "Caso Master volta a Mendonça",
+   "Amodei é Personalidade do Ano",
+   "Plano da Nvidia contra desvio de chips",
+   "Nscale pausa data center da Anthropic",
+   "Nestlé investiga vazamento de dados",
+   "Nova queda das ações de tecnologia",
+   "Cúpula do orçamento da UE adiada",
+   "UE aprova acordo com a Índia",
+   "Eisenkot assume governo de Israel"
+  ]
+ },
+ {
   "data": "2026-12-10",
   "titulo": "Arizona encerra 10 horas de conclave sem acordo; negociação do orçamento volta na sexta",
   "duracao": "5:54",
@@ -346,30 +372,6 @@
    "França cria reservas de terras raras",
    "Consórcio dos EUA fica com Lukoil",
    "Estônia fecha fronteira com Rússia"
-  ]
- },
- {
-  "data": "2026-11-27",
-  "titulo": "Crise federal: De Wever reconvoca partidos na segunda; Anders é alternativa ao Vooruit",
-  "duracao": "3:53",
-  "arquivo": "audio/2026-11-27.mp3",
-  "capitulos": [
-   "De Wever reconvoca partidos na segunda",
-   "Cuidadores mantêm seguro-desemprego até 2029",
-   "Sciensano põe Bélgica em código amarelo",
-   "Valônia para obra do Google",
-   "Jornalista do Le Soir sai por IA",
-   "Trabuco confirmado na Fazenda",
-   "Bolsonaro melhora, mas segue na UTI",
-   "Comissão aprova prévia do Orçamento 2027",
-   "Sabatina do STF fica para 2027",
-   "Nvidia suspende envios ao Sudeste Asiático",
-   "Temu muda práticas na UE",
-   "SpaceX liberada para um milhão de satélites",
-   "Cúpula da UE sem acordo no orçamento",
-   "Hernández de Cos rumo ao BCE",
-   "IG Metall fecha acordo salarial",
-   "Zelensky critica Trump e Putin"
   ]
  }
 ]
