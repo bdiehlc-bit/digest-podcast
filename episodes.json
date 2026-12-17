@@ -1,5 +1,33 @@
 [
  {
+  "data": "2026-12-17",
+  "titulo": "Atualização: De Wever fala hoje na Câmara pela primeira vez desde a queda do governo",
+  "duracao": "5:20",
+  "arquivo": "audio/2026-12-17.mp3",
+  "capitulos": [
+   "De Wever fala hoje na Câmara",
+   "Mandato para negociar nuclear com Engie",
+   "UE cobra revisão da lei Breyne",
+   "Começa a epidemia de gripe",
+   "Orçamento da Federação Valônia-Bruxelas aprovado",
+   "Bélgica entra na coalizão antimísseis Freyja",
+   "Flexi-jobs sustentam o emprego",
+   "Bolsonaro pede pena de 22 anos",
+   "Toffoli mantém CBS em 2027",
+   "TSE julga caso Dallagnol",
+   "Multa a bancos vai à sanção",
+   "Desenrola 3.0 vai à sanção",
+   "Senado aprova lei dos mercados digitais",
+   "Google paga US$ 1 bi à FTC",
+   "Meta lança recursos para adolescentes",
+   "Ex-pesquisadores acusam OpenAI e Anthropic",
+   "Hernández de Cos presidirá o BCE",
+   "UE e Índia assinam acordo comercial",
+   "Conta de gás pode bater recorde",
+   "Trump veta lei sobre arquivos Epstein"
+  ]
+ },
+ {
   "data": "2026-12-16",
   "titulo": "Atualização: maioria barra convocação de De Wever; governo segue em assuntos correntes",
   "duracao": "5:40",
@@ -345,34 +373,6 @@
    "Energia cara corta consumo dos europeus",
    "Seguro-desemprego no menor nível desde 1969",
    "Ataques a Kiev e tensão com Paris e Londres"
-  ]
- },
- {
-  "data": "2026-12-03",
-  "titulo": "De Wever convoca reunião decisiva sobre o orçamento nesta quinta às 11h",
-  "duracao": "5:41",
-  "arquivo": "audio/2026-12-03.mp3",
-  "capitulos": [
-   "De Wever convoca reunião decisiva",
-   "Mais 800 milhões de economia até 2029",
-   "Bélgica deixa projeto do caça SCAF",
-   "Vinheta: alguns motoristas pagarão mais",
-   "Flandres escolhe zonas para minirreatores",
-   "Vazamento de dados de clientes da JBC",
-   "Armas da FN Herstal no Brasil",
-   "PIB do Brasil recua 0,4%",
-   "Lula discute novo pacote fiscal",
-   "Dino cobra regras da escala 5x2",
-   "Indicação ao STF fica para 2027",
-   "Último dia para justificar ausência",
-   "Oito gigantes europeus unem forças em IA",
-   "Claude nos data centers das empresas",
-   "OpenAI libera agente Dots no Plus",
-   "Inquérito sobre Huang pode se ampliar",
-   "Drones russos atingem centro de Kiev",
-   "Otan dividida sobre mísseis russos",
-   "UE discute restringir vistos a russos",
-   "WEF prevê 89 milhões de empregos"
   ]
  }
 ]
