@@ -1,5 +1,34 @@
 [
  {
+  "data": "2026-12-19",
+  "titulo": "Ataque hacker ao fisco belga expõe dados de cerca de 600 mil pessoas",
+  "duracao": "4:18",
+  "arquivo": "audio/2026-12-19.mp3",
+  "capitulos": [
+   "Ataque hacker ao fisco belga",
+   "Banco Nacional: não há dinheiro",
+   "Reforma muda datas de aposentadoria",
+   "Pesquisa: PTB e Vlaams Belang em alta",
+   "Geely assume fábrica da Volvo em Gent",
+   "Valônia aprova reforma das APE",
+   "Bruxelas aprova orçamento de 2027",
+   "Infecções respiratórias em código laranja",
+   "Boulos e Erika Hilton entram no PT",
+   "Alencar Santana será líder do governo",
+   "Audo Faleiro deve assumir o Itamaraty",
+   "Fux homologa socorro ao BRB",
+   "Salário mínimo de R$ 1.743 em 2027",
+   "Moraes revisa penas de 67 condenados",
+   "ChatGPT ganha conversa por vídeo",
+   "EFF quer desligar IA no Google",
+   "Um terço das empresas europeias usa IA",
+   "EUA proíbem carros chineses",
+   "EUA estudam ação militar em Cuba",
+   "Alemanha estuda proibir a AfD",
+   "Proposta proíbe políticos de terem ações"
+  ]
+ },
+ {
   "data": "2026-12-18",
   "titulo": "Atualização: De Wever abre caminho para eleições via revisão da Constituição",
   "duracao": "5:18",
@@ -347,32 +376,6 @@
    "Crise de Ormuz custa bilhões ao Catar",
    "Israel diz ter matado chefe do Hamas",
    "Novembro passa de dois graus"
-  ]
- },
- {
-  "data": "2026-12-05",
-  "titulo": "Escândalo na Justiça: chefe de gabinete adjunta de Verlinden é presa e oposição pede demissão da ministra",
-  "duracao": "5:16",
-  "arquivo": "audio/2026-12-05.mp3",
-  "capitulos": [
-   "Escândalo atinge ministra Verlinden",
-   "Seguro-desemprego: limitados caem à metade",
-   "Tribunal de Contas reprova contas federais",
-   "Flandres liga 38 radares de trecho",
-   "Retorno real das compras militares",
-   "STF forma maioria pela Dosimetria",
-   "Lula ameaça rever regras do Mercosul",
-   "PGR denuncia ex-presidente do INSS",
-   "Regras de transição do fim da 6x1",
-   "Pobreza no menor nível da série",
-   "Nvidia admite falhas em controles",
-   "TSMC investe mais US$ 100 bilhões",
-   "Apollo acusa OpenAI de limitar testes",
-   "Europa depende da SpaceX para lançar",
-   "EUA perdem 6 mil empregos",
-   "OCDE eleva previsão global",
-   "Lagarde vai comandar o Fórum Econômico",
-   "Alemanha estuda taxar carros elétricos"
   ]
  }
 ]
