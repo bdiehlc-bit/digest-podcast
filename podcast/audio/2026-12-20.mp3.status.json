@@ -1,0 +1,43 @@
+{
+ "ok": false,
+ "motivo": "espera_pedida_acima_do_limite (HTTP 429)",
+ "blocos": 2,
+ "reaproveitados": 0,
+ "chamadas": 4,
+ "erros": [
+  {
+   "bloco": 0,
+   "tentativa": 1,
+   "rota": "interactions",
+   "modelo": "gemini-3.8-flash-tts",
+   "http": 503,
+   "tipo": "transitorio"
+  },
+  {
+   "bloco": 0,
+   "tentativa": 2,
+   "rota": "interactions",
+   "modelo": "gemini-3.8-flash-tts",
+   "http": 503,
+   "tipo": "transitorio"
+  },
+  {
+   "bloco": 0,
+   "tentativa": 3,
+   "rota": "interactions",
+   "modelo": "gemini-3.8-flash-tts",
+   "http": 503,
+   "tipo": "transitorio"
+  },
+  {
+   "bloco": 0,
+   "tentativa": 4,
+   "rota": "interactions",
+   "modelo": "gemini-3.8-flash-tts",
+   "http": 429,
+   "tipo": "limite_temporario"
+  }
+ ],
+ "modelos": [],
+ "partes": "/home/user/digest-podcast/podcast/audio/2026-12-20.mp3.partes"
+}
