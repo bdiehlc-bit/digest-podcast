@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Inflação belga sobe para 5,15% e aciona aumento de 2% em aposentadorias e benefícios</title>
+      <description>Neste episódio: Inflação e indexação na Bélgica, Salários privados sobem 4,35%, Cinco dias extras por recém-nascido, Reformas do trabalho podem parar, MyGov.be atrasa para 2027, Contrato do bpost é prorrogado, Lula chega a 18 ministros, Buscas contra ataques antes da posse, PF indicia Paulo Guedes, Prévia da inflação brasileira, Rio cria taxa de turismo, Altman pede agência para IA, Nvidia mantém propriedade de chips, Cibersegurança sobrecarregada na Bélgica, Ambientes de teste para IA, Trégua comercial entre EUA e China, Inflação americana em 3,8%, Trégua de Natal na Ucrânia, SpaceX limitou satélites na Ucrânia, Finlândia derruba objeto voador.</description>
+      <link>https://bdiehlc-bit.github.io/digest-podcast/?ep=2026-12-24</link>
+      <guid isPermaLink="false">2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <enclosure url="https://bdiehlc-bit.github.io/digest-podcast/audio/2026-12-24.mp3" length="1836093" type="audio/mpeg"/>
+      <itunes:duration>5:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Atualização: hackers levaram dados de carteira de identidade de 292.000 clientes do bpost</title>
       <description>Neste episódio: Dados roubados de clientes do bpost, MR ainda tenta relançar o governo, Preço das casas sobe na Valônia, Policiais ameaçam greve por novas armas, Novo corte nas contribuições patronais, Fila de abrigo para asilo zerada, Verbas do Beliris para Bruxelas, Flandres dispensa vistoria de carro usado, Buscas em escritório de Flávio Bolsonaro, TSE abre ação contra Lula, Acordo entre Brasil e EUA sobre embaixadores, Trabuco monta a equipe da Fazenda, Supremo adia decisão sobre liminares, Moonshot lança IA para chips chineses, Nvidia cai na bolsa, X endurece regras para usuários, Trégua de Natal na Ucrânia, Presidente do Commerzbank vai sair, Zona do euro em 2027, Trump e a ajuda a Israel.</description>
       <link>https://bdiehlc-bit.github.io/digest-podcast/?ep=2026-12-23</link>
@@ -139,16 +149,6 @@
       <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
       <enclosure url="https://bdiehlc-bit.github.io/digest-podcast/audio/2026-12-10.mp3" length="2125389" type="audio/mpeg"/>
       <itunes:duration>5:54</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Conclave do orçamento entra no 2º dia sem acordo; negociação retoma hoje à tarde</title>
-      <description>Neste episódio: Conclave segue sem acordo, Bônus do Estado com imposto de 15%, Possível vazamento na AG Insurance, Novos horários da SNCB no domingo, Acordo nuclear com a Engie atrasa, Importação recorde de eletricidade, Ministério Público financeiro aprovado, Solidaris: 43% abrem mão de tratamento, Aborto até 18 semanas em debate, Últimos navios de gás russo, Congresso corre com ajuste fiscal, Urgência para taxar big techs, Maioridade penal passa em comissão, Ala de Boulos troca PSOL pelo PT, Microsoft pede leis para IA, Nuvem da Amazon e Microsoft na DMA, Desvio de chips da Nvidia, Fed decide juros sob pressão, AfD governa a Saxônia-Anhalt, Novas sanções ao petróleo iraniano.</description>
-      <link>https://bdiehlc-bit.github.io/digest-podcast/?ep=2026-12-09</link>
-      <guid isPermaLink="false">2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-      <enclosure url="https://bdiehlc-bit.github.io/digest-podcast/audio/2026-12-09.mp3" length="1999677" type="audio/mpeg"/>
-      <itunes:duration>5:33</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
