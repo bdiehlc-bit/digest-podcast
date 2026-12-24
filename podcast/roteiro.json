@@ -1,0 +1,126 @@
+[
+ {
+  "speaker": "Ana",
+  "text": "Olá! Hoje é quinta-feira, vinte e quatro de dezembro, véspera de Natal. Eu sou a Ana."
+ },
+ {
+  "speaker": "Leo",
+  "text": "E eu sou o Leo. Este é o Digest Diário, com as notícias da Bélgica, do Brasil, da tecnologia e da economia."
+ },
+ {
+  "speaker": "Ana",
+  "text": "O destaque de hoje mexe com o bolso. A inflação belga subiu para pouco mais de cinco por cento em dezembro, segundo o instituto de estatística, o Statbel."
+ },
+ {
+  "speaker": "Leo",
+  "text": "E com isso foi ultrapassado o chamado índice-pivô. É o gatilho que aumenta automaticamente alguns rendimentos. Aposentadorias, benefícios sociais e salários do setor público sobem dois por cento em março."
+ },
+ {
+  "speaker": "Ana",
+  "text": "E o que está puxando os preços, Leo?"
+ },
+ {
+  "speaker": "Leo",
+  "text": "Principalmente a energia, quase trinta e cinco por cento mais cara do que há um ano. A eletricidade acelerou bastante em dezembro. O gás natural ficou quase estável, mas ainda custa cerca de sessenta e cinco por cento a mais do que um ano atrás."
+ },
+ {
+  "speaker": "Ana",
+  "text": "Já os combustíveis ajudaram a segurar o índice no mês. E, sem energia e sem alimentos frescos, a inflação fica bem mais baixa, perto de dois e meio por cento."
+ },
+ {
+  "speaker": "Leo",
+  "text": "Para quem trabalha no setor privado, a correção segue outro calendário. Mais de meio milhão de empregados da comissão paritária duzentos terão reajuste de quatro vírgula trinta e cinco por cento já em primeiro de janeiro."
+ },
+ {
+  "speaker": "Ana",
+  "text": "Mas atenção: esse percentual vale até quatro mil euros brutos. A parte do salário acima disso sobe só dois por cento. Vale conferir a sua comissão paritária no contracheque."
+ },
+ {
+  "speaker": "Leo",
+  "text": "Boa notícia para quem teve bebê. O governo aprovou cinco dias extras de folga por criança, para nascimentos a partir de janeiro de dois mil e vinte e seis. Só um dos pais pode usar, a partir de abril."
+ },
+ {
+  "speaker": "Ana",
+  "text": "Mas o texto ainda precisa passar pelo Parlamento. E outras mudanças no trabalho podem ficar na gaveta. Sem um governo pleno, param o vale-refeição de doze euros e o registro obrigatório de horas, segundo a consultoria SD Worx."
+ },
+ {
+  "speaker": "Leo",
+  "text": "Também atrasou a carteira de identidade digital. O aplicativo MyGov deveria cumprir hoje o prazo europeu, mas ficou para dois mil e vinte e sete. A versão que valeria como documento físico nem tem data."
+ },
+ {
+  "speaker": "Ana",
+  "text": "E o contrato do bpost com o Estado foi prorrogado por até um ano. Agências e caixas automáticos continuam como estão, por enquanto. Ainda há discussão sobre o dinheiro."
+ },
+ {
+  "speaker": "Leo",
+  "text": "Vamos ao Brasil. Lula anunciou mais dez ministros, e já são dezoito confirmados. Camilo Santana vai para a Casa Civil, Rui Costa para Minas e Energia e Gleisi Hoffmann para o Desenvolvimento Social."
+ },
+ {
+  "speaker": "Ana",
+  "text": "Segundo a Jovem Pan, o advogado Marco Aurélio de Carvalho foi escolhido para a Justiça. A posse é no dia cinco de janeiro."
+ },
+ {
+  "speaker": "Leo",
+  "text": "E justamente por causa da posse, a polícia do Distrito Federal fez buscas contra quinze suspeitos de planejar ações violentas em Brasília. Duas pessoas foram presas, segundo a governadora. Em Diadema, na Grande São Paulo, foram achados explosivos."
+ },
+ {
+  "speaker": "Ana",
+  "text": "A Polícia Federal indiciou o ex-ministro Paulo Guedes numa investigação sobre investimentos em criptomoedas. A apuração envolve a empresa OnilX, que tinha contrato com a consultoria dele. A defesa diz que não há provas e fala em abuso."
+ },
+ {
+  "speaker": "Leo",
+  "text": "A prévia da inflação brasileira acelerou para zero vírgula sessenta e sete por cento em dezembro. No ano, ficou em torno de cinco por cento. Alimentos e passagens aéreas pesaram."
+ },
+ {
+  "speaker": "Ana",
+  "text": "E quem mora fora e vai ao Rio deve pôr mais uma conta no orçamento. A partir de vinte e três de março, a cidade cobra uma taxa de até vinte reais por dia, por no máximo sete dias."
+ },
+ {
+  "speaker": "Leo",
+  "text": "O que conta é onde a pessoa mora, não a nacionalidade. Ou seja, brasileiro que vive na Bélgica paga o valor cheio. Quem mora no Brasil tem metade de desconto."
+ },
+ {
+  "speaker": "Ana",
+  "text": "Tecnologia. O chefe da OpenAI, Sam Altman, pediu ao governo americano uma agência federal para os sistemas de inteligência artificial mais poderosos. Ela poderia até limitar a capacidade desses modelos."
+ },
+ {
+  "speaker": "Leo",
+  "text": "A Nvidia, pressionada pelo contrabando de chips para a China, disse que vai manter a propriedade dos chips quando desconfiar do comprador. Na prática, esse cliente alugaria o equipamento."
+ },
+ {
+  "speaker": "Ana",
+  "text": "Na Bélgica, as empresas de cibersegurança estão sobrecarregadas. Uma delas recebe cinco vezes mais pedidos do que há um ano. Os especialistas temem mais ataques durante as festas."
+ },
+ {
+  "speaker": "Leo",
+  "text": "O governo belga também aprovou um anteprojeto para criar ambientes de teste de inteligência artificial. As empresas poderão experimentar seus produtos com acompanhamento das autoridades, antes de vender."
+ },
+ {
+  "speaker": "Ana",
+  "text": "Na economia mundial, Estados Unidos e China prorrogaram por seis meses a trégua na guerra comercial. Ela terminaria em dez de janeiro e agora vai até dez de julho."
+ },
+ {
+  "speaker": "Leo",
+  "text": "E a inflação americana segue teimosa: quase quatro por cento em doze meses, em novembro. A economia cresceu forte no terceiro trimestre, e o mercado aposta em nova alta de juros em janeiro."
+ },
+ {
+  "speaker": "Ana",
+  "text": "Uma atualização sobre a Ucrânia. A trégua de Natal com a Rússia entrou em vigor. O presidente Trump diz que ela vai até o dia vinte e seis, e há outras duas pausas previstas, no Ano-Novo e no Natal ortodoxo."
+ },
+ {
+  "speaker": "Leo",
+  "text": "E a SpaceX, de Elon Musk, admitiu que limitou a internet por satélite usada pela Ucrânia. A empresa alega quebra de contrato, por causa do uso em drones militares. Kiev diz que isso atrapalhou a defesa aérea."
+ },
+ {
+  "speaker": "Ana",
+  "text": "Também na quarta, a Finlândia derrubou um objeto voador não tripulado que entrou no país vindo da Rússia. Ainda não se sabe se era drone ou míssil. Ninguém se feriu."
+ },
+ {
+  "speaker": "Leo",
+  "text": "Por hoje é isso. Os links de todas as notícias estão no e-mail. Obrigado pela companhia!"
+ },
+ {
+  "speaker": "Ana",
+  "text": "E um feliz Natal!"
+ }
+]
