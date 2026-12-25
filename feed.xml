@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Proximus e TotalEnergies avisam que dados de clientes podem ter sido expostos</title>
+      <description>Neste episódio: Vazamento na Proximus e na TotalEnergies, Rei critica os partidos, Alerta de sabotagem na defesa belga, Dez F-16 belgas para a Ucrânia, Recall de especiarias e pimenta-rosa, Lula promete tarifa zero, PGR quer Fachin no caso Master, Moraes reduz mais 57 penas, Datafolha: expectativa para Lula, O que muda no Brasil em 2027, Ataque à Basware atinge Europabank, Trump sancionará limite a chips, Falta dinheiro vivo no Canadá, Trump e intervenção em Cuba, Violações na trégua de Natal, Economia dos EUA até 2029, Preços da ceia na Europa.</description>
+      <link>https://bdiehlc-bit.github.io/digest-podcast/?ep=2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+      <enclosure url="https://bdiehlc-bit.github.io/digest-podcast/audio/2026-12-25.mp3" length="1568253" type="audio/mpeg"/>
+      <itunes:duration>4:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Inflação belga sobe para 5,15% e aciona aumento de 2% em aposentadorias e benefícios</title>
       <description>Neste episódio: Inflação e indexação na Bélgica, Salários privados sobem 4,35%, Cinco dias extras por recém-nascido, Reformas do trabalho podem parar, MyGov.be atrasa para 2027, Contrato do bpost é prorrogado, Lula chega a 18 ministros, Buscas contra ataques antes da posse, PF indicia Paulo Guedes, Prévia da inflação brasileira, Rio cria taxa de turismo, Altman pede agência para IA, Nvidia mantém propriedade de chips, Cibersegurança sobrecarregada na Bélgica, Ambientes de teste para IA, Trégua comercial entre EUA e China, Inflação americana em 3,8%, Trégua de Natal na Ucrânia, SpaceX limitou satélites na Ucrânia, Finlândia derruba objeto voador.</description>
       <link>https://bdiehlc-bit.github.io/digest-podcast/?ep=2026-12-24</link>
@@ -139,16 +149,6 @@
       <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
       <enclosure url="https://bdiehlc-bit.github.io/digest-podcast/audio/2026-12-11.mp3" length="2045037" type="audio/mpeg"/>
       <itunes:duration>5:40</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Arizona encerra 10 horas de conclave sem acordo; negociação do orçamento volta na sexta</title>
-      <description>Neste episódio: Orçamento: 10 horas sem acordo, Verlinden fica apesar da busca, Manifestação trava Bruxelas hoje, Metade dos dentistas sem vagas, Valônia barra data center do Google, Odoo vira primeira decacorn belga, Energia mais cara em Bruxelas, Câmara aprova taxa sobre big techs, Senado adia PEC do ajuste, Lula e Alckmin diplomados hoje, Caso Master: PGR e ministros do STF, UE adia fim do embargo ao frango, Nvidia lista onze alertas de risco, UE quer barrar demissão por algoritmo, Reino Unido investiga Meta no WhatsApp, Hawley propõe moratória de data centers, Acordo sobre o euro digital, Fed sobe juros de novo, UE acelera mobilidade militar, Atentado contra presidente da Colômbia.</description>
-      <link>https://bdiehlc-bit.github.io/digest-podcast/?ep=2026-12-10</link>
-      <guid isPermaLink="false">2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-      <enclosure url="https://bdiehlc-bit.github.io/digest-podcast/audio/2026-12-10.mp3" length="2125389" type="audio/mpeg"/>
-      <itunes:duration>5:54</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
