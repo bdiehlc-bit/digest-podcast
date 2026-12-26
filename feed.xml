@@ -12,6 +12,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Bélgica deve fechar 2026 com recorde de quase 11.800 falências, estima a Unizo</title>
+      <description>Neste episódio: Recorde de falências na Bélgica, MR é hackeado no Natal, HelloFresh avisa clientes sobre vazamento, Ameaça à defesa belga continua, Socialistas tentam se reaproximar dos empresários, Fachin e o caso Master, PT e os 41 ministérios, Acordo da dívida de Minas Gerais, Nova variante da covid no Brasil, Natal mais quente em São Paulo, Holanda proíbe óculos da Meta, OpenAI religa modelo experimental, Europeus freiam centros de dados, Ataque hacker à Iberia, Congresso cria comissão de IA, Euro cai cerca de 9%, Mísseis em Kiev após a trégua, Finlândia suspeita de avião russo, Putin convoca 286 mil, Irã ameaça centros de IA.</description>
+      <link>https://bdiehlc-bit.github.io/digest-podcast/?ep=2026-12-26</link>
+      <guid isPermaLink="false">2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+      <enclosure url="https://bdiehlc-bit.github.io/digest-podcast/audio/2026-12-26.mp3" length="2030205" type="audio/mpeg"/>
+      <itunes:duration>5:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Proximus e TotalEnergies avisam que dados de clientes podem ter sido expostos</title>
       <description>Neste episódio: Vazamento na Proximus e na TotalEnergies, Rei critica os partidos, Alerta de sabotagem na defesa belga, Dez F-16 belgas para a Ucrânia, Recall de especiarias e pimenta-rosa, Lula promete tarifa zero, PGR quer Fachin no caso Master, Moraes reduz mais 57 penas, Datafolha: expectativa para Lula, O que muda no Brasil em 2027, Ataque à Basware atinge Europabank, Trump sancionará limite a chips, Falta dinheiro vivo no Canadá, Trump e intervenção em Cuba, Violações na trégua de Natal, Economia dos EUA até 2029, Preços da ceia na Europa.</description>
       <link>https://bdiehlc-bit.github.io/digest-podcast/?ep=2026-12-25</link>
@@ -139,16 +149,6 @@
       <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
       <enclosure url="https://bdiehlc-bit.github.io/digest-podcast/audio/2026-12-12.mp3" length="1850205" type="audio/mpeg"/>
       <itunes:duration>5:08</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Orçamento belga: negociação retoma hoje às 15h e Vooruit diz que proposta ainda é insuficiente</title>
-      <description>Neste episódio: Orçamento retoma hoje às 15h, Moção sobre Verlinden sem quórum, Valônia barra orçamentos de Liège e Charleroi, Cigarro volta aos supermercados, Cloudflare desliga 1.1.1.1 na Bélgica, Vazamento de dados na hey!, Câmara aprova texto-base da PEC, Taxa sobre big techs vai à sanção, Lula diplomado: não disputo mais, Caso Master volta a Mendonça, Amodei é Personalidade do Ano, Plano da Nvidia contra desvio de chips, Nscale pausa data center da Anthropic, Nestlé investiga vazamento de dados, Nova queda das ações de tecnologia, Cúpula do orçamento da UE adiada, UE aprova acordo com a Índia, Eisenkot assume governo de Israel.</description>
-      <link>https://bdiehlc-bit.github.io/digest-podcast/?ep=2026-12-11</link>
-      <guid isPermaLink="false">2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-      <enclosure url="https://bdiehlc-bit.github.io/digest-podcast/audio/2026-12-11.mp3" length="2045037" type="audio/mpeg"/>
-      <itunes:duration>5:40</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
